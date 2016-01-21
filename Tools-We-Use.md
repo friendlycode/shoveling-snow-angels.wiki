@@ -1,0 +1,13 @@
+The tools below are common to many of Friendly Code and Code for America's projects and communication.
+
+# Github
+
+
+
+# Slack
+Slack is an open team communication tool. Our preference is to use Slack over email for two main purposes. First, nothing is lost, conversations and information shared remains in the channel chronologically and can also be searched. Secondly, it is open to everyone which spreads knowledge equally and enables new members to get up to speed by reading the history of a channel.
+
+Anyone at Friendly Code can add you to our Slack Team. From there all conversations about this project are in the #project-snowangels channel.
+
+- [Take a tour of Slack](https://friendlycode.slack.com/is), take a few moments and enjoy the video tour
+- Slack also offers desktop and mobile applications
