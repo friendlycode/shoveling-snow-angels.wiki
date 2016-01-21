@@ -1,7 +1,11 @@
 The tools below are common to many of Friendly Code and Code for America's projects and communication.
 
 # Github
+Is a collaborative development workflow. Additional third party tools can be used in conjunction with Github.
 
+Following are some useful tools:
+- Waffle: A simple project management tool. 
+- Prose:
 
 
 # Slack
