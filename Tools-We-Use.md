@@ -4,7 +4,7 @@ The tools below are common to many of Friendly Code and Code for America's proje
 Is a collaborative development workflow. Additional third party tools can be used in conjunction with Github.
 
 Following are some useful tools:
-- Waffle: A simple project management tool. 
+- Waffle: A simple project management tool. Here is the [Shoveling Snow Angels' Waffle.](https://waffle.io/friendlycode/shoveling-snow-angels)
 - Prose:
 
 
